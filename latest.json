@@ -1,7 +1,7 @@
 {
-  "version": "0.9.6",
+  "version": "0.9.7",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.6.zip",
+  "file": "updates/cliphaus-app-0.9.7.zip",
   "electron": "33.2.1",
-  "notes": "Videos in der Übersicht per Ziehen sortieren (⋮⋮). Die Reihenfolge gilt fürs ganze Team, auch auf dem iPhone."
+  "notes": "B-Roll pro Kunde: Clips reinziehen, mit Vorschau und Ordnern, direkt in CapCut/DaVinci ziehen (auch mehrere mit ⌘-Klick). Auch im Video unter „B-Roll vom Kunden“."
 }
