@@ -1,7 +1,7 @@
 {
-  "version": "0.9.5",
+  "version": "0.9.6",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.5.zip",
+  "file": "updates/cliphaus-app-0.9.6.zip",
   "electron": "33.2.1",
-  "notes": "Fix: Fehlermeldung „no such file … video.json.tmp“ beim Umbenennen eines Videos."
+  "notes": "Videos in der Übersicht per Ziehen sortieren (⋮⋮). Die Reihenfolge gilt fürs ganze Team, auch auf dem iPhone."
 }
