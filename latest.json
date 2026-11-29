@@ -1,7 +1,7 @@
 {
-  "version": "0.9.7",
+  "version": "0.9.8",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.7.zip",
+  "file": "updates/cliphaus-app-0.9.8.zip",
   "electron": "33.2.1",
-  "notes": "B-Roll pro Kunde: Clips reinziehen, mit Vorschau und Ordnern, direkt in CapCut/DaVinci ziehen (auch mehrere mit ⌘-Klick). Auch im Video unter „B-Roll vom Kunden“."
+  "notes": "B-Roll pro Projekt: oben in jedem Monat eine feste Zeile „B-Roll“. Ein altes „B-ROLLS“-Video lässt sich mit einem Klick umwandeln."
 }
