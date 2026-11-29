@@ -1,7 +1,7 @@
 {
-  "version": "0.9.4",
+  "version": "0.9.5",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.4.zip",
+  "file": "updates/cliphaus-app-0.9.5.zip",
   "electron": "33.2.1",
-  "notes": "Auf Festplatte verschieben: Kunden landen direkt in deinem Ordner „Cliphaus Kunden“, ohne doppelten Ordner. Der Ort wird gemerkt."
+  "notes": "Fix: Fehlermeldung „no such file … video.json.tmp“ beim Umbenennen eines Videos."
 }
