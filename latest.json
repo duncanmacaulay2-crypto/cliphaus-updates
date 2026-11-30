@@ -1,7 +1,7 @@
 {
-  "version": "0.9.8",
+  "version": "0.9.9",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.8.zip",
+  "file": "updates/cliphaus-app-0.9.9.zip",
   "electron": "33.2.1",
-  "notes": "B-Roll pro Projekt: oben in jedem Monat eine feste Zeile „B-Roll“. Ein altes „B-ROLLS“-Video lässt sich mit einem Klick umwandeln."
+  "notes": "Ein Export-Ordner für alle Videos: Exporte mit „Vid 1“, „Vid 2“ … im Namen landen automatisch im passenden Video. „Final“ im Namen = Final."
 }
