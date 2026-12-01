@@ -1,7 +1,7 @@
 {
-  "version": "0.9.10",
+  "version": "0.9.11",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.10.zip",
+  "file": "updates/cliphaus-app-0.9.11.zip",
   "electron": "33.2.1",
-  "notes": "Export-Ordner auch auf der Festplatte (automatisch neben deinen Kunden) und eigene Export-Ordner wählbar. Cliphaus sortiert aus allen automatisch ein."
+  "notes": "Export-Ordner pro Monat: Jeder Monat hat seinen eigenen _Export-Eingang. „Vid 2“ dort landet immer im Vid 2 dieses Monats, egal wie viele Kunden ein Vid 2 haben."
 }
