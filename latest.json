@@ -1,7 +1,7 @@
 {
-  "version": "0.9.11",
+  "version": "0.9.12",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.11.zip",
+  "file": "updates/cliphaus-app-0.9.12.zip",
   "electron": "33.2.1",
-  "notes": "Export-Ordner pro Monat: Jeder Monat hat seinen eigenen _Export-Eingang. „Vid 2“ dort landet immer im Vid 2 dieses Monats, egal wie viele Kunden ein Vid 2 haben."
+  "notes": "Video als Word-Datei (.docx) exportieren, z. B. ein Kreativ-Video als Pitch mit Moodboard und Shot-Bildern. In Word oder Pages bearbeiten und verschicken."
 }
