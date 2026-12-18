@@ -1,7 +1,7 @@
 {
-  "version": "0.9.12",
+  "version": "0.9.13",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.12.zip",
+  "file": "updates/cliphaus-app-0.9.13.zip",
   "electron": "33.2.1",
-  "notes": "Video als Word-Datei (.docx) exportieren, z. B. ein Kreativ-Video als Pitch mit Moodboard und Shot-Bildern. In Word oder Pages bearbeiten und verschicken."
+  "notes": "Einzelne Monate auf die Festplatte auslagern („⛁ Auf Festplatte“ unter jedem Monat) und wieder zurück nach iCloud holen. Kunde und laufende Monate bleiben in iCloud."
 }
