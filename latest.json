@@ -1,7 +1,7 @@
 {
-  "version": "0.9.16",
+  "version": "0.9.17",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.16.zip",
+  "file": "updates/cliphaus-app-0.9.17.zip",
   "electron": "33.2.1",
-  "notes": "Verschieben per Ziehen: Video auf einen anderen Monat ziehen (Übersicht oder Seitenleiste), oder einen Monat in der Seitenleiste auf einen anderen Kunden ziehen."
+  "notes": "Freigabe: Stellst du ein Video auf „Freigegeben“, gilt es jetzt auch beim Posting als freigegeben (auch wenn nur eine Final-Datei da ist)."
 }
