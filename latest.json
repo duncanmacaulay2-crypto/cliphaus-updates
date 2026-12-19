@@ -1,7 +1,7 @@
 {
-  "version": "0.9.14",
+  "version": "0.9.15",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.14.zip",
+  "file": "updates/cliphaus-app-0.9.15.zip",
   "electron": "33.2.1",
-  "notes": "Posting-Erinnerungen: Mitteilung 1 Stunde vorher und genau zur Posting-Zeit (Einstellungen → Posting-Erinnerungen). Klick öffnet das Video."
+  "notes": "Videos verschieben: einzelne Videos oder einen ganzen Monat zu einem anderen Kunden oder Monat umziehen („Verschieben …“ unter jedem Monat oder im Video unter „Video verwalten“)."
 }
