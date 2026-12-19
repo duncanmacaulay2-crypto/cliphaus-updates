@@ -1,7 +1,7 @@
 {
-  "version": "0.9.15",
+  "version": "0.9.16",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.15.zip",
+  "file": "updates/cliphaus-app-0.9.16.zip",
   "electron": "33.2.1",
-  "notes": "Videos verschieben: einzelne Videos oder einen ganzen Monat zu einem anderen Kunden oder Monat umziehen („Verschieben …“ unter jedem Monat oder im Video unter „Video verwalten“)."
+  "notes": "Verschieben per Ziehen: Video auf einen anderen Monat ziehen (Übersicht oder Seitenleiste), oder einen Monat in der Seitenleiste auf einen anderen Kunden ziehen."
 }
