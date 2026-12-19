@@ -1,7 +1,7 @@
 {
-  "version": "0.9.13",
+  "version": "0.9.14",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.13.zip",
+  "file": "updates/cliphaus-app-0.9.14.zip",
   "electron": "33.2.1",
-  "notes": "Einzelne Monate auf die Festplatte auslagern („⛁ Auf Festplatte“ unter jedem Monat) und wieder zurück nach iCloud holen. Kunde und laufende Monate bleiben in iCloud."
+  "notes": "Posting-Erinnerungen: Mitteilung 1 Stunde vorher und genau zur Posting-Zeit (Einstellungen → Posting-Erinnerungen). Klick öffnet das Video."
 }
