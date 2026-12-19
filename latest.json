@@ -1,7 +1,7 @@
 {
-  "version": "0.9.17",
+  "version": "0.9.18",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.17.zip",
+  "file": "updates/cliphaus-app-0.9.18.zip",
   "electron": "33.2.1",
-  "notes": "Freigabe: Stellst du ein Video auf „Freigegeben“, gilt es jetzt auch beim Posting als freigegeben (auch wenn nur eine Final-Datei da ist)."
+  "notes": "Schneller aktuell: Cliphaus lädt alle 8 Sekunden neu, solange das Fenster vorne ist, und sofort, wenn du ins Fenster zurückkommst. Dazu: Stage „Freigegeben“ zählt als Freigabe."
 }
