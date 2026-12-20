@@ -1,7 +1,7 @@
 {
-  "version": "0.9.18",
+  "version": "0.9.19",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.18.zip",
+  "file": "updates/cliphaus-app-0.9.19.zip",
   "electron": "33.2.1",
-  "notes": "Schneller aktuell: Cliphaus lädt alle 8 Sekunden neu, solange das Fenster vorne ist, und sofort, wenn du ins Fenster zurückkommst. Dazu: Stage „Freigegeben“ zählt als Freigabe."
+  "notes": "RAW auf Festplatte: Nur die RAW-Dateien eines Videos oder eines ganzen Monats auf die SSD legen. Export, Final und Skript bleiben in iCloud."
 }
