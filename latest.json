@@ -1,7 +1,7 @@
 {
-  "version": "0.9.19",
+  "version": "0.9.20",
   "kind": "app",
-  "file": "updates/cliphaus-app-0.9.19.zip",
+  "file": "updates/cliphaus-app-0.9.20.zip",
   "electron": "33.2.1",
-  "notes": "RAW auf Festplatte: Nur die RAW-Dateien eines Videos oder eines ganzen Monats auf die SSD legen. Export, Final und Skript bleiben in iCloud."
+  "notes": "Posting-Termine gehen nicht mehr verloren: Cliphaus überschreibt keine Änderungen vom Team mehr. Posting-Tag und Uhrzeit getrennt, Uhrzeit im Kalender."
 }
